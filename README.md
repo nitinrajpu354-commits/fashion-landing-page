@@ -17,12 +17,6 @@ A modern and minimal fashion landing page built using **HTML** and **CSS**. This
 * HTML5
 * CSS3
 
-## 📂 Project Structure
-
-├── index.html
-├── style.css
-└── README.md
-
 ## 📸 Preview
 
 The page includes:

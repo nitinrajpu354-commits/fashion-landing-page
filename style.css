@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Helvetica';
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(235, 227, 227);
+}
+
+#nav {
+    padding: 10px 30px;
+}
+
+#nav a {
+    color: black;
+    text-decoration: none;
+    margin-right: 30px;
+    font-size: 15px;
+}
+
+#main>p {
+    font-size: 275px;
+    padding-left: 45px;
+}
+
+#btm-left {
+    width: 140px;
+    position: absolute;
+    bottom: 20%;
+    left: 4%;
+}
+
+#btm-left h5 {
+    margin-bottom: 4px;
+}
+
+#product-text {
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+
+#material-text {
+    font-size: 10px;
+}
+
+#btm-bar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    padding: 20px 50px;
+}
+
+#btm-bar p {
+    font-size: 15px;
+}
+
+#btm-bar a {
+    color: black;
+    font-size: 20px;
+}
+
+#main>img {
+    position: absolute;
+}
+
+#main #first {
+    height: 200px;
+    top: 50%;
+    left: 40%;
+    z-index: 1;
+}
+
+#main #second {
+    height: 190px;
+    width: 150px;
+    top: 65%;
+    left: 50%;
+    z-index: 2;
+}
+
+#main #third {
+    height: 275px;
+    top: 37%;
+    left: 60%;
+    z-index: 3;
+}
